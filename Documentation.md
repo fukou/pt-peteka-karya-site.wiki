@@ -47,7 +47,14 @@ Example when using the data attributes:
 ```HTML
 
 <div class="slideshow-outer">
-   <div class="slideshow" data-items-xl="6" data-items-lg="5" data-items-md="4" data-items-sm="3" data-items-xs="2" data-autoplay="false" data-loop="true">   
+   <div class="slideshow" 
+        data-items-xl="6" 
+        data-items-lg="5" 
+        data-items-md="4" 
+        data-items-sm="3" 
+        data-items-xs="2" 
+        data-autoplay="false" 
+        data-loop="true">   
       <!-- Slider items -->
       <div class="grid-item">
       </div>
