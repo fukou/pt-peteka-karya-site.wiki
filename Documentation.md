@@ -43,6 +43,8 @@ Use the data attribute to adjust the settings. See the reference below:
 | data-drag="true"         | Changing slides by dragging them.                                                                               | Boolean (true or false)    |
 | data-rewind="true"       | Moves to the opposite edge when reaching the first or last slide.                                               | Boolean (true or false)    |
 
+## Markup
+
 Example when using the data attributes:
 ```HTML
 
